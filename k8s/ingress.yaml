@@ -1,0 +1,22 @@
+# Reverse proxy tại biên cluster (cần Ingress Controller, ví dụ ingress-nginx).
+# Luồng: Client → Ingress (LB) → Service api-gateway → Pod ApiGateway (YARP) → Service order|inventory|accounting → Pod backend (LB).
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: erp-api-ingress
+  annotations:
+    # ingress-nginx: tăng body size nếu cần upload lớn
+    nginx.ingress.kubernetes.io/proxy-body-size: "32m"
+spec:
+  ingressClassName: nginx
+  rules:
+    - host: erp.local
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: api-gateway
+                port:
+                  number: 80

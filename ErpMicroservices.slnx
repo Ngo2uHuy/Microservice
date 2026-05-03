@@ -1,0 +1,20 @@
+<Solution>
+  <Project Path="AccountingService.Api/AccountingService.Api.csproj" />
+  <Project Path="AccountingService.Application/AccountingService.Application.csproj" />
+  <Project Path="AccountingService.Domain/AccountingService.Domain.csproj" />
+  <Project Path="AccountingService.Infrastructure/AccountingService.Infrastructure.csproj" />
+  <Project Path="ApiGateway/ApiGateway.csproj" />
+  <Project Path="InventoryService.Api/InventoryService.Api.csproj" />
+  <Project Path="InventoryService.Application/InventoryService.Application.csproj" />
+  <Project Path="InventoryService.Domain/InventoryService.Domain.csproj" />
+  <Project Path="InventoryService.Infrastructure/InventoryService.Infrastructure.csproj" />
+  <Project Path="NotificationService.Api/NotificationService.Api.csproj" />
+  <Project Path="NotificationService.Application/NotificationService.Application.csproj" />
+  <Project Path="NotificationService.Domain/NotificationService.Domain.csproj" />
+  <Project Path="NotificationService.Infrastructure/NotificationService.Infrastructure.csproj" />
+  <Project Path="OrderService.Api/OrderService.Api.csproj" />
+  <Project Path="OrderService.Application/OrderService.Application.csproj" />
+  <Project Path="OrderService.Domain/OrderService.Domain.csproj" />
+  <Project Path="OrderService.Infrastructure/OrderService.Infrastructure.csproj" />
+  <Project Path="SharedKernel/SharedKernel.csproj" />
+</Solution>
